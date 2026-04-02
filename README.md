@@ -1,1 +1,2 @@
 # odin-recipes
+"In this program I will demonstrate the lessons I have gained in in The Odin Project where I will use basic html tags to create a simple recipe website. This program will include pictures, links, and texts. Thank you <3"
